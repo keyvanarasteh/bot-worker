@@ -28,7 +28,8 @@
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "docs/api"
   ],
   "keywords": [
     "telegram",
@@ -43,7 +44,9 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test",
-    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\""
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "docs": "typedoc",
+    "prepublishOnly": "npm run docs && npm run build"
   },
   "dependencies": {
     "@tgstack/bot-core": "^0.1.0",
@@ -59,6 +62,8 @@
     "prettier": "^3.2.4",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.47.0",
-    "vitest": "^3.2.0"
+    "vitest": "^3.2.0",
+    "typedoc": "^0.28.20",
+    "typedoc-plugin-markdown": "^4.14.1"
   }
 }
