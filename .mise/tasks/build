@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+#MISE description="Build the project"
+#MISE sources=["src/**/*"]
+
+rm -rf dist
+bun build ./src/index.ts --outdir dist --root src --format esm --target browser
+tsc --declaration --emitDeclarationOnly --outDir dist --noEmit false
+find dist -name '*.test.d.ts' -delete
