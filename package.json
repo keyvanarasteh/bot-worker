@@ -39,7 +39,7 @@
     "bot-worker"
   ],
   "scripts": {
-    "build": "mise run build",
+    "build": "bash .mise/tasks/build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test",
