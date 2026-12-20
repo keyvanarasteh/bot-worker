@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/bot-worker" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/bot-worker: sleek glowing orange-amber Cloudflare Worker hexagon dispatching webhook, queue, and cron lightning streams on a deep obsidian #0B0F17 background, minimalist vector tech banner -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a pure #000000 black background: small crisp eyebrow "CLOUDFLARE WORKERS" above a bold tight-tracked #F5F5F7 SF Pro sans-serif title "@tgstack/bot-worker", and below it a minimalist vector hexagon dispatching webhook, queue, and cron lines in crisp white hairlines and #0071E3 Apple blue accent, ultra-clean Apple keynote aesthetic -->
 
 # @tgstack/bot-worker
 
